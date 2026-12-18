@@ -1,4 +1,10 @@
-salve rapaziada
-sou andrylls, tambem conhecido como androlinha
-pronomes: ele/delas
-só faço merda, sou insuportável, mas vale a pena conhecer
+# Andrylls Ramos
+
+Técnico de Informática e Sistemas | VIPEX, Marinha Grande 🇵🇹 Construo ferramentas para indústria e pessoas: gestão operacional, plano alimentar e mais.
+
+Contacto: andrylls.ramos@gmail.com
+
+## Projetos publicados
+
+- Gestão operacional: https://gestao-operacional-orcin.vercel.app
+- Plano alimentar: https://plano-alimentar-psi.vercel.app
